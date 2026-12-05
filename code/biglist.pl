@@ -722,7 +722,7 @@ sub get_locations {
         {
             name    => "American Giants Museum",
             address => "100 SW Arch St, Atlanta IL",
-            blurb   => qq|Not all of Route 66 is crumbling. Some of it is being revived. This place is a museum of Muffler People. Joel Baker is another name you should know. He's been obsessed with these giants for his entire life. He researches, finds, buys, restores, and sells them. And he makes YouTube videos about the whole process. Some of the giants at this museum belong to him.|,
+            blurb   => qq|Not all of Route 66 is crumbling. Some of it is being revived. This place is a museum of Muffler People. Mark Klein, Lee Woods, Mary Beth Babcock, and Joel Baker have been leading the Muffler Man revival all across America.|,
         },
         {
             name             => "Hot Dog Muffler Man",
@@ -1845,11 +1845,6 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
             blurb   => qq|Tucumcari is the closest you will come to experiencing Route 66 as it was in the old days. It's not just a neon revival town. Some of those old signs are still buzzing, unrestored.|,
         },
         {
-            name    => "Del's Restaurant",
-            address => "1202 US Rte 66, Tucumcari NM",
-            blurb   => qq||,
-        },
-        {
             name    => "Roadrunner Lodge Motel",
             address => "1023 E Rte 66 Blvd, Tucumcari NM",
             blurb   => qq||,
@@ -2538,7 +2533,7 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Mitla Cafe",
             address => "602 N Mt Vernon Ave, San Bernardino CA",
-            blurb   => qq||,
+            blurb   => qq|This place might have invented the hard-shelled taco.|,
         },
         {
             name    => "Wigwam Village Motel",
