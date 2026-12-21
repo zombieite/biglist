@@ -512,7 +512,8 @@ sub get_locations {
         {
             name    => "Navy Pier",
             address => "600 E Grand Ave, Chicago IL",
-            blurb   => qq|The new official beginning of Route 66. Some say it's ridiculous. The road itself never began here. I say it's perfect. The opening image of a story should be a bookend, a mirror for the closing image of the story. The story of Route 66 ends at a pier. Now it begins at a pier, too.|,
+            blurb   =>
+qq|The new official beginning of Route 66. Some say it's ridiculous. The road itself never began here. I say it's perfect. The opening image of a story should be a bookend, a mirror for the closing image of the story. The story of Route 66 ends at a pier. Now it begins at a pier, too.|,
         },
         {
             name    => "Sable Hotel",
@@ -537,7 +538,8 @@ sub get_locations {
         {
             name    => "Art Institute of Chicago",
             address => "111 S Michigan Ave, Chicago IL",
-            blurb   => qq|Monet's every stroke contains frivolity. He used to say, "I like to paint as a bird sings." Viewing a Monet is an active process. You can't properly appreciate a Monet while seated. You have to approach the painting, then step back, then look away, then look back. A work by Monet is a three dimensional object, just as much a sculpture as a painting. Van Gogh was a better artist, but Monet had more fun.|,
+            blurb   =>
+qq|Monet's every stroke contains frivolity. He used to say, "I like to paint as a bird sings." Viewing a Monet is an active process. You can't properly appreciate a Monet while seated. You have to approach the painting, then step back, then look away, then look back. A work by Monet is a three dimensional object, just as much a sculpture as a painting. Van Gogh was a better artist, but Monet had more fun.|,
         },
         {
             name    => "Chicago Route 66 Start of the Trail Sign",
@@ -562,7 +564,8 @@ sub get_locations {
         {
             name    => "Lulu's Hot Dogs",
             address => "1000 S Leavitt St, Chicago IL",
-            blurb   => qq|You won't be able to eat everything you see on the Route. I still haven't eaten here. Whether you eat at these places or not, stop in, say hello, and drop a tip in the jar. The food itself doesn't always matter. I put places on this list because they're beautiful, quirky, old, luxurious, or delicious. They don't have to be all of those things at once.|,
+            blurb   =>
+qq|You won't be able to eat everything you see on the Route. I still haven't eaten here. Whether you eat at these places or not, stop in, say hello, and drop a tip in the jar. The food itself doesn't always matter. I put places on this list because they're beautiful, quirky, old, luxurious, or delicious. They don't have to be all of those things at once.|,
         },
         {
             name    => "Steak 'n Egger",
@@ -577,7 +580,8 @@ sub get_locations {
         {
             name    => "Cigars & Stripes BBQ Lounge",
             address => "6715 Ogden Ave, Berwyn IL",
-            blurb   => qq|There is a "Muffler Man" here, the first of many. A Muffler Man is a giant, human-shaped fiberglass sculpture. They dotted the landscape of mid-Twentieth century America. They sometimes held mufflers in their hands. Some are old, some are new. Wait till you see Atlanta Illinois and Tulsa Oklahoma.|,
+            blurb   =>
+qq|There is a "Muffler Man" here, the first of many. A Muffler Man is a giant, human-shaped fiberglass sculpture. They dotted the landscape of mid-Twentieth century America. They sometimes held mufflers in their hands. Some are old, some are new. Wait till you see Atlanta Illinois and Tulsa Oklahoma.|,
         },
         {
             name    => "Berwyn's Toy & Trains",
@@ -597,7 +601,8 @@ sub get_locations {
         {
             name    => "Old Joliet Prison",
             address => "1125 Collins St, Joliet IL",
-            blurb   => qq|We can't talk about Joliet Prison without talking about The Blues Brothers. That film is an archive of Americana. The music in that film spanned the entire Twentieth Century. Cab Calloway started making music in 1927, the year Angel Delgadillo was born, and one year after Route 66 came into being. Due to swift advances in music and communication technology, the Twentieth Century spawned a new genre of music every single decade. When was the last time you heard a truly new genre of music?|,
+            blurb   =>
+qq|We can't talk about Joliet Prison without talking about The Blues Brothers. That film is an archive of Americana. The music in that film spanned the entire Twentieth Century. Cab Calloway started making music in 1927, the year Angel Delgadillo was born, and one year after Route 66 came into being. Due to swift advances in music and communication technology, the Twentieth Century spawned a new genre of music every single decade. When was the last time you heard a truly new genre of music?|,
         },
         {
             name    => "First Dairy Queen",
@@ -612,12 +617,14 @@ sub get_locations {
         {
             name    => "Harrah's Joliet",
             address => "151 N Joliet St, Joliet IL",
-            blurb   => qq|Room 221 has a "Room Attack" painting of the Blues Brothers behind the abstract picture hanging on the wall. The top of the frame is hanging by a simple pair of hooks. It can be lifted off the hooks, but before you will be able to do that, the bottom of the frame must be separated from the wall. The bottom has T-shaped anchors that must be rotated 90° with a narrow pair of pliers to enable the bottom of the frame to be separated from the wall.|,
+            blurb   =>
+qq|Room 221 has a "Room Attack" painting of the Blues Brothers behind the abstract picture hanging on the wall. The top of the frame is hanging by a simple pair of hooks. It can be lifted off the hooks, but before you will be able to do that, the bottom of the frame must be separated from the wall. The bottom has T-shaped anchors that must be rotated 90° with a narrow pair of pliers to enable the bottom of the frame to be separated from the wall.|,
         },
         {
             name    => "Blues Brothers Copmobile",
             address => "2410 S Chicago St, Joliet IL",
-            blurb   => qq|My favorite scene in The Blues Brothers is when they park their car at the end of a narrow alley, in a tiny electrical closet just a few inches wider than the car itself. This was originally supposed to be an explanation of how the car got its supernatural powers. I always saw it as a humorous but accurate depiction of the hassles of city parking. If you have no idea what scene I'm talking about, that could be because it was cut from some versions of the film.|,
+            blurb   =>
+qq|My favorite scene in The Blues Brothers is when they park their car at the end of a narrow alley, in a tiny electrical closet just a few inches wider than the car itself. This was originally supposed to be an explanation of how the car got its supernatural powers. I always saw it as a humorous but accurate depiction of the hassles of city parking. If you have no idea what scene I'm talking about, that could be because it was cut from some versions of the film.|,
         },
         {
             name    => "Gemini Giant",
@@ -642,7 +649,8 @@ sub get_locations {
         {
             name    => "80s Car Museum",
             address => "316 W Waupansie St, Dwight IL",
-            blurb   => qq|In the 80s, we were pretty sure that modern cars would not be loved and preserved like the cars from the glory days of the 50s, 60s, and 70s. Safety and fuel economy were making cars boring. Or at least, that's what we thought. Nowadays, these 80s cars seem quirky and fun compared to the nondescript blobs that silently and cleanly traverse the interstates that parallel Route 66.|,
+            blurb   =>
+qq|In the 80s, we were pretty sure that modern cars would not be loved and preserved like the cars from the glory days of the 50s, 60s, and 70s. Safety and fuel economy were making cars boring. Or at least, that's what we thought. Nowadays, these 80s cars seem quirky and fun compared to the nondescript blobs that silently and cleanly traverse the interstates that parallel Route 66.|,
         },
         {
             name    => "Dwight Coin Laundry",
@@ -667,12 +675,14 @@ sub get_locations {
         {
             name    => "Route 66 Association of Illinois",
             address => "110 W Howard St, Pontiac IL",
-            blurb   => qq|Bob Waldmire was a Route 66 artist. His name is one of the names you should learn and remember during this trip. His orange Volkswagen bus is here. His "Land Yacht" school bus is also here, sometimes. In 2024, by sheer chance, I ended up here right on one of the rare days that the bus was here and the interior was open to the public. I put some video of the Land Yacht up on YouTube. Search for "Wasteland Firebird Route 66."|,
+            blurb   =>
+qq|Bob Waldmire was a Route 66 artist. His name is one of the names you should learn and remember during this trip. His orange Volkswagen bus is here. His "Land Yacht" school bus is also here, sometimes. In 2024, by sheer chance, I ended up here right on one of the rare days that the bus was here and the interior was open to the public. I put some video of the Land Yacht up on YouTube. Search for "Wasteland Firebird Route 66."|,
         },
         {
             name    => "Pontiac Oakland Auto Museum",
             address => "205 N Mill St, Pontiac IL",
-            blurb   => qq|My name is Wasteland Firebird because I own a 1975 Pontiac Firebird Trans Am, and I drive it around in the wasteland. I came here from an alternate timeline where a near-apocalyptic event happened in the year 1981. I came here to tell you that you don't know how good you have it.|,
+            blurb   =>
+              qq|My name is Wasteland Firebird because I own a 1975 Pontiac Firebird Trans Am, and I drive it around in the wasteland. I came here from an alternate timeline where a near-apocalyptic event happened in the year 1981. I came here to tell you that you don't know how good you have it.|,
         },
         {
             name    => "Wally's",
@@ -687,7 +697,8 @@ sub get_locations {
         {
             name    => "Lexington Route 66 Memory Lane",
             address => "Parade Rd, Lexington IL",
-            blurb   => qq|Entropy cannot be stopped. The Route is crumbling before our eyes. There are some nostalgic signs here. But this section used to be covered in beautiful trees. Now it's just a bare stretch of road. I got some video of this spot with all of its trees back in 2024, you can find it on my YouTube channel.|,
+            blurb   =>
+qq|Entropy cannot be stopped. The Route is crumbling before our eyes. There are some nostalgic signs here. But this section used to be covered in beautiful trees. Now it's just a bare stretch of road. I got some video of this spot with all of its trees back in 2024, you can find it on my YouTube channel.|,
         },
         {
             name    => "Shake Shack",
@@ -707,7 +718,8 @@ sub get_locations {
         {
             name    => "Funks Grove Pure Maple Sirup Farm",
             address => "Funks Grove Township IL",
-            blurb   => qq|When traveling, you might think you have little need for maple syrup. But think a little harder. Most restaurants give you the fake stuff nowadays. Wouldn't it be good to have your own supply of the good stuff? And what if you run out of coolant or wiper fluid? I'm sure maple syrup would work fine for that. You can also just buy a really small piece of candy made out of syrup.|,
+            blurb   =>
+qq|When traveling, you might think you have little need for maple syrup. But think a little harder. Most restaurants give you the fake stuff nowadays. Wouldn't it be good to have your own supply of the good stuff? And what if you run out of coolant or wiper fluid? I'm sure maple syrup would work fine for that. You can also just buy a really small piece of candy made out of syrup.|,
         },
         {
             name    => "Arcadia America's Playable Arcade Museum",
@@ -853,7 +865,8 @@ sub get_locations {
         {
             name    => "Soulsby Service Station",
             address => "710 W 1st St, Mt Olive IL",
-            blurb   => qq|When I first saw this place, I stood outside and enjoyed the fact that it existed. Then I turned and walked away. But my traveling companion tried the door, and found it open. You're free to walk around alone in here. It's a profound experience, knowing that someone you don't know trusts you, and knowing that they put all of this here for you.|,
+            blurb   =>
+qq|When I first saw this place, I stood outside and enjoyed the fact that it existed. Then I turned and walked away. But my traveling companion tried the door, and found it open. You're free to walk around alone in here. It's a profound experience, knowing that someone you don't know trusts you, and knowing that they put all of this here for you.|,
         },
         {
             name    => "Henry's Rabbit Ranch",
@@ -934,18 +947,21 @@ sub get_locations {
         {
             name    => "Crown Candy Kitchen",
             address => "1401 St Louis Ave, St Louis MO",
-            blurb   => qq|If we see the journey down Route 66 as a story, we're breaking into Act II. The hero accepts the call to adventure! Not all of this journey will be fun and games. Sometimes you'll have to go through a bad part of town to get to a good part of town. Are you ready for adventure? The Crown Candy Kitchen is all about fat and sugar.|,
+            blurb   =>
+qq|If we see the journey down Route 66 as a story, we're breaking into Act II. The hero accepts the call to adventure! Not all of this journey will be fun and games. Sometimes you'll have to go through a bad part of town to get to a good part of town. Are you ready for adventure? The Crown Candy Kitchen is all about fat and sugar.|,
         },
         {
-            name             => "Auto Seat Covers sign",
-            address          => "4017 Gravois Ave, St Louis MO",
-            blurb            => qq|The St. Louis Arch is known as "The Gateway to the West." Manifest Destiny was the idea that God wanted the Europeans to spread out into America. I don't think that any supernatural being really cared where Europeans ended up living. And there were some people living here already. The Europeans did some bad things to those people. But ultimately, we all came together to make this the best country on Earth.|,
+            name    => "Auto Seat Covers sign",
+            address => "4017 Gravois Ave, St Louis MO",
+            blurb   =>
+qq|The St. Louis Arch is known as "The Gateway to the West." Manifest Destiny was the idea that God wanted the Europeans to spread out into America. I don't think that any supernatural being really cared where Europeans ended up living. And there were some people living here already. The Europeans did some bad things to those people. But ultimately, we all came together to make this the best country on Earth.|,
             url_address_only => 1,
         },
         {
             name    => "Donut Drive In",
             address => "6525 Chippewa St, St Louis MO",
-            blurb   => qq|America was the first country on Earth where your social class didn't matter. It didn't matter who you knew or who your parents were. All that mattered was what you were capable of. If you were hard-working, creative, passionate, skilled, talented, good at marketing, good at networking, able to see things through, and willing to risk it all, you'd almost certainly succeed. That's the American Dream. America was the world's first self-organizing meritocracy.|,
+            blurb   =>
+qq|America was the first country on Earth where your social class didn't matter. It didn't matter who you knew or who your parents were. All that mattered was what you were capable of. If you were hard-working, creative, passionate, skilled, talented, good at marketing, good at networking, able to see things through, and willing to risk it all, you'd almost certainly succeed. That's the American Dream. America was the world's first self-organizing meritocracy.|,
         },
         {
             name    => "Ted Drewes Frozen Custard",
@@ -995,7 +1011,8 @@ sub get_locations {
         {
             name    => "Meramec Caverns",
             address => "1135 Hwy W, Sullivan MO",
-            blurb   => qq|Some people go for the nature stuff. I'm more into the midcentury Americana. But I figured this place was obligatory, so I went. I didn't expect to walk out in tears. Not only is the place gorgeous, but at the end, they project a patriotic short film about America on the cavern walls.|,
+            blurb   =>
+qq|Some people go for the nature stuff. I'm more into the midcentury Americana. But I figured this place was obligatory, so I went. I didn't expect to walk out in tears. Not only is the place gorgeous, but at the end, they project a patriotic short film about America on the cavern walls.|,
         },
         {
             name    => "Shamrock Court Motel",
@@ -1097,7 +1114,8 @@ sub get_locations {
         {
             name    => "Munger Moss Motel",
             address => "1336 US Rt 66, Lebanon MO",
-            blurb   => qq|The organization that is restoring the sign is different from the organization that runs the motel, and the motel isn't exactly a motel because it's more like apartments, but they tell me that might be changing, and maybe you can stay here like it's a motel again. I dunno, just go look at the sign.|,
+            blurb   =>
+qq|The organization that is restoring the sign is different from the organization that runs the motel, and the motel isn't exactly a motel because it's more like apartments, but they tell me that might be changing, and maybe you can stay here like it's a motel again. I dunno, just go look at the sign.|,
         },
         {
             name    => "Smokin' Jones BBQ Wrink's Market",
@@ -1220,7 +1238,8 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Gary's Gay Parita Sinclair",
             address => "21118 Old 66, Ash Grove MO",
-            blurb   => qq|I think there's still a signed copy of my book, Heads Will Rock: A chronicle of postapocalyptic mayhem hidden in this place. It's free for the taking. It's about a postapocalyptic journey up Route 66, to recommission the old destroyed Pontiac Firebird factory in Norwood Ohio.|,
+            blurb   =>
+              qq|I think there's still a signed copy of my book, Heads Will Rock: A chronicle of postapocalyptic mayhem hidden in this place. It's free for the taking. It's about a postapocalyptic journey up Route 66, to recommission the old destroyed Pontiac Firebird factory in Norwood Ohio.|,
         },
         {
             name    => "Spencer Station",
@@ -1281,7 +1300,8 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Gearhead Curios",
             address => "520 S Main St, Galena KS",
-            blurb   => qq|Things are about to get weird. Route 66 is not just a road anymore. Nowadays, Route 66 is a collective project to preserve, restore, and revive the art, architecture, and history of mid-Twentieth century America. Aaron Perry from Gearhead Curios understands this far better than most.|,
+            blurb   =>
+qq|Things are about to get weird. Route 66 is not just a road anymore. Nowadays, Route 66 is a collective project to preserve, restore, and revive the art, architecture, and history of mid-Twentieth century America. Aaron Perry from Gearhead Curios understands this far better than most.|,
         },
         {
             name    => "Galena Mining & Historical Museum",
@@ -1311,12 +1331,14 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Dallas' Dairyette",
             address => "103 N Main St, Quapaw OK",
-            blurb   => qq|In my video "Route 66 from Carthage to Catoosa, April 16, 2025," I asked six middle-school students if they'd ever heard of the American Dream. They all said no. I hope that was because they're like fish who don't know that they're swimming in something called "water." Even so, we must teach the next generation not to take prosperity for granted. Poverty and suffering is humanity's natural state. Wealth and happiness is a rare exception in human history.|,
+            blurb   =>
+qq|In my video "Route 66 from Carthage to Catoosa, April 16, 2025," I asked six middle-school students if they'd ever heard of the American Dream. They all said no. I hope that was because they're like fish who don't know that they're swimming in something called "water." Even so, we must teach the next generation not to take prosperity for granted. Poverty and suffering is humanity's natural state. Wealth and happiness is a rare exception in human history.|,
         },
         {
             name    => "Dairy King",
             address => "100 N Main St, Commerce OK",
-            blurb   => qq|The current owners took over this place in 1980 and I don't think their prices have changed since. Last time I was here, the lady accidentally charged me \$2.50 for an \$8.50 order. When I pointed out the error, she used a calculator to determine the amount I still had left to pay. But if I'm ever lucky enough to reach her age, I'll be satisfied if I have half of her mental acuity. Her elderly son gets up every day at 3am to run 10 miles, and he rides around in the only car ever offered with a factory flame job: a Chrysler PT Cruiser.|,
+            blurb   =>
+qq|The current owners took over this place in 1980 and I don't think their prices have changed since. Last time I was here, the lady accidentally charged me \$2.50 for an \$8.50 order. When I pointed out the error, she used a calculator to determine the amount I still had left to pay. But if I'm ever lucky enough to reach her age, I'll be satisfied if I have half of her mental acuity. Her elderly son gets up every day at 3am to run 10 miles, and he rides around in the only car ever offered with a factory flame job: a Chrysler PT Cruiser.|,
         },
         {
             name    => "Waylan's Ku-Ku",
@@ -1406,7 +1428,8 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Buck Atom's Cosmic Curios on 66",
             address => "1347 E 11th St, Tulsa OK",
-            blurb   => qq|Mary Beth Babcock is another name you should remember. She's at the center of the modern-day Route 66 revival. She's the dreamer behind the long strip of Muffler Men in Tulsa now known as the Land of the Giants. Buck Atom. Stella Atom. Cowboy Bob. Rosie the Riveter. Meadow Gold Mack.|,
+            blurb   =>
+qq|Mary Beth Babcock is another name you should remember. She's at the center of the modern-day Route 66 revival. She's the dreamer behind the long strip of Muffler Men in Tulsa now known as the Land of the Giants. Buck Atom. Stella Atom. Cowboy Bob. Rosie the Riveter. Meadow Gold Mack.|,
         },
         {
             name    => "Buck's Vintage",
@@ -1419,9 +1442,10 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
             blurb   => qq|Great work from local artists.|,
         },
         {
-            name             => "Toynbee Tile",
-            address          => "600 S Boston Ave, Tulsa OK",
-            blurb            => qq|Cross in the crosswalks, looking down at the ground. There is a small linoleum Toynbee Tile mosaic embedded in the asphalt. Mosaics like these have been mysteriously appearing in cities around the world since the early 80s. I'd make a documentary about them, but someone already did. It's called Resurrect Dead: The Mystery of the Toynbee Tiles.|,
+            name    => "Toynbee Tile",
+            address => "600 S Boston Ave, Tulsa OK",
+            blurb   =>
+qq|Cross in the crosswalks, looking down at the ground. There is a small linoleum Toynbee Tile mosaic embedded in the asphalt. Mosaics like these have been mysteriously appearing in cities around the world since the early 80s. I'd make a documentary about them, but someone already did. It's called Resurrect Dead: The Mystery of the Toynbee Tiles.|,
             url_address_only => 1,
         },
         {
@@ -1564,7 +1588,8 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Pops 66",
             address => "660 OK-66, Arcadia OK",
-            blurb   => qq|I'm a connoisseur of soda pop, and I highly recommend this place. If you don't know what to try, I'd suggest a Moxie. If you think it tastes like medicine, that's because it originally was medicine. And if you think moxie is a cool word to name a soda after, you've got it backwards. The soda came first.|,
+            blurb   =>
+qq|I'm a connoisseur of soda pop, and I highly recommend this place. If you don't know what to try, I'd suggest a Moxie. If you think it tastes like medicine, that's because it originally was medicine. And if you think moxie is a cool word to name a soda after, you've got it backwards. The soda came first.|,
         },
         {
             name    => "1889 Territorial School",
@@ -1634,17 +1659,20 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Hinton Junctions Courts and Cafe",
             address => "16153 Old 66 Rd, Hinton OK",
-            blurb   => qq|Here's a list of some stuff that was either discovered, invented, perfected, or widely adopted in the Twentieth Century. Antibiotics, anesthesia, surgery, contraception, clean water, indoor plumbing, biotechnology, Norman Borlaug's miracle strains of wheat, batteries, light bulbs, air conditioning and refrigeration, washing machines, nuclear power, solar power, telephones, mobile phones, photography, radio, movies, television, computers, internet, cars, airplanes, and space travel.|,
+            blurb   =>
+qq|Here's a list of some stuff that was either discovered, invented, perfected, or widely adopted in the Twentieth Century. Antibiotics, anesthesia, surgery, contraception, clean water, indoor plumbing, biotechnology, Norman Borlaug's miracle strains of wheat, batteries, light bulbs, air conditioning and refrigeration, washing machines, nuclear power, solar power, telephones, mobile phones, photography, radio, movies, television, computers, internet, cars, airplanes, and space travel.|,
         },
         {
             name    => "Lucille's Historic Highway Gas Station",
             address => "US Rte 66, Hydro OK",
-            blurb   => qq|Keep in mind that all of this happened despite two world wars, the Great Depression, and the worldwide threat of Soviet and Chinese communist expansion during the Cold War. In just a hundred years we figured out more stuff than we had figured out in the entire hundred thousand years that preceded it. Sure there was fire and the wheel. Agriculture and domestication. Spoken language and written language and the printing press. But that ain't much to figure out in a hundred thousand years.|,
+            blurb   =>
+qq|Keep in mind that all of this happened despite two world wars, the Great Depression, and the worldwide threat of Soviet and Chinese communist expansion during the Cold War. In just a hundred years we figured out more stuff than we had figured out in the entire hundred thousand years that preceded it. Sure there was fire and the wheel. Agriculture and domestication. Spoken language and written language and the printing press. But that ain't much to figure out in a hundred thousand years.|,
         },
         {
             name    => "Major Tom Astronaut",
             address => "201 W Main St, Weatherford OK",
-            blurb   => qq|In the Twentieth Century, we traveled by horses, cars, airplanes, and space rockets, all in the same century. My grandfather saw it all. By the time we got to the moon landing, he refused to believe it was real. He wasn't a conspiracy theorist. His brain just couldn't grasp that such a thing was possible.|,
+            blurb   =>
+qq|In the Twentieth Century, we traveled by horses, cars, airplanes, and space rockets, all in the same century. My grandfather saw it all. By the time we got to the moon landing, he refused to believe it was real. He wasn't a conspiracy theorist. His brain just couldn't grasp that such a thing was possible.|,
         },
         {
             name    => "Oklahoma Route 66 Museum",
@@ -1730,12 +1758,14 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Buc-ee's",
             address => "9900 E I-40, Amarillo TX",
-            blurb   => qq|If you want to try something weird and American, something that even a lot of Americans haven't tried, look for a Chick-O-Stick. Peanut butter and toasted coconut, no chocolate. Fresh ones are better, so buy them from a high-traffic business like Buc-ee's. If they're crunchy, they're fresh. If they're chewy or sticky, they're stale.|,
+            blurb   =>
+qq|If you want to try something weird and American, something that even a lot of Americans haven't tried, look for a Chick-O-Stick. Peanut butter and toasted coconut, no chocolate. Fresh ones are better, so buy them from a high-traffic business like Buc-ee's. If they're crunchy, they're fresh. If they're chewy or sticky, they're stale.|,
         },
         {
             name    => "Big Texan Steak Ranch",
             address => "7701 I-40, Amarillo TX",
-            blurb   => qq|Some places are just a gimmick, and that's fine. But this gimmick has some of the best food on the Route, and it's a great motel, too. Some say The Big Texan is not actually on Route 66. I say The Big Texan is like the Eiffel Tower. If I happened to be passing two blocks away from it, I'd make a point to stop by.|,
+            blurb   =>
+qq|Some places are just a gimmick, and that's fine. But this gimmick has some of the best food on the Route, and it's a great motel, too. Some say The Big Texan is not actually on Route 66. I say The Big Texan is like the Eiffel Tower. If I happened to be passing two blocks away from it, I'd make a point to stop by.|,
         },
         {
             name    => "Slug Bug Ranch",
@@ -1760,7 +1790,8 @@ Buc-ee's is privately held, so they can focus on customer happiness without worr
         {
             name    => "Lile Art Gallery",
             address => "2719 SW 6th Ave, Amarillo TX",
-            blurb   => qq|In the old car factories in Detroit, paint used to build up in layers on the walls in the areas where they painted the cars. You could chip pieces off and polish them into beautiful multicolored "stones" called "Fordite." Spray paint builds up on the cars at the Cadillac Ranch, too. Bob Lile harvests this paint to create "Cadillite" jewelry.|,
+            blurb   =>
+qq|In the old car factories in Detroit, paint used to build up in layers on the walls in the areas where they painted the cars. You could chip pieces off and polish them into beautiful multicolored "stones" called "Fordite." Spray paint builds up on the cars at the Cadillac Ranch, too. Bob Lile harvests this paint to create "Cadillite" jewelry.|,
         },
         {
             name    => "Smokey Joe's",
@@ -1806,7 +1837,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Milburn-Price Culture Museum",
             address => "1005 Coke St, Vega TX",
-            blurb   => qq|The best places defy description. The first time I visited, I made a recording of my ten-step philosophy of life via a telephone booth. The second time I visited, I held a tarantula in my hands. The third time I visited, I mentioned that my pocket knife had been stolen, and the owner gifted me one from his huge stash. What is it you're actually supposed to be doing here? I still haven't figured that out.|,
+            blurb   =>
+qq|The best places defy description. The first time I visited, I made a recording of my ten-step philosophy of life via a telephone booth. The second time I visited, I held a tarantula in my hands. The third time I visited, I mentioned that my pocket knife had been stolen, and the owner gifted me one from his huge stash. What is it you're actually supposed to be doing here? I still haven't figured that out.|,
         },
         {
             name             => "Roadrunner Drive-in sign",
@@ -1817,7 +1849,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Midpoint Cafe",
             address => "305 Historic Rte 66, Adrian TX",
-            blurb   => qq|You're at the midpoint of Route 66. The two most crucial points in a story are the midpoint (halfway through the story) and the all-is-lost moment (two-thirds of the way through the story). The midpoint and the all-is-lost moment tend to mirror each other. Things seem good now. But the story isn't over. Things are about to take a turn.|,
+            blurb   =>
+qq|You're at the midpoint of Route 66. The two most crucial points in a story are the midpoint (halfway through the story) and the all-is-lost moment (two-thirds of the way through the story). The midpoint and the all-is-lost moment tend to mirror each other. Things seem good now. But the story isn't over. Things are about to take a turn.|,
         },
         {
             name    => "Dream Maker Station",
@@ -1918,7 +1951,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Sun & Sand Restaurant",
             address => "2050 US Rte 66, Santa Rosa NM",
-            blurb   => qq|Last time I came through, the most beautiful sign on Route 66 was lying on the ground, destroyed by rust, wind, and entropy. Just one year before, I'd seen it standing, proud and tall. It's ok to cry. Not just for the sign. For all of Route 66. For everyone who's come and gone. For the American Dream that's been all but forgotten.|,
+            blurb   =>
+qq|Last time I came through, the most beautiful sign on Route 66 was lying on the ground, destroyed by rust, wind, and entropy. Just one year before, I'd seen it standing, proud and tall. It's ok to cry. Not just for the sign. For all of Route 66. For everyone who's come and gone. For the American Dream that's been all but forgotten.|,
         },
         {
             name    => "Blue Hole",
@@ -1933,7 +1967,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Clines Corners Travel Center",
             address => "Clines Corners NM",
-            blurb   => qq|This successful business has cheap apartments on-site and good paying jobs. It would be a great place for a young person to get started building their own American Dream. It's a bit desolate, but no one said it would be easy. If you know a young person who's "failed to launch," (still living with their parents in their twenties or thirties) offer to buy them a bus ticket to Clines Corners.|,
+            blurb   =>
+qq|This successful business has cheap apartments on-site and good paying jobs. It would be a great place for a young person to get started building their own American Dream. It's a bit desolate, but no one said it would be easy. If you know a young person who's "failed to launch," (still living with their parents in their twenties or thirties) offer to buy them a bus ticket to Clines Corners.|,
         },
         {
             name    => "Sal & Inez's Service Station",
@@ -2003,7 +2038,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Hotel Chaco",
             address => "2000 Bellamah Ave NW, Albuquerque NM",
-            blurb   => qq|The works of Vince Gilligan, set in Albuquerque, ranked: 1. Pluribus (the most important battle humanity has ever fought, but you might have trouble deciding which side you're on). 2. Better Call Saul (watch it before Breaking Bad, it's better, and it's a prequel anyway). 3. Breaking Bad.|,
+            blurb   =>
+qq|The works of Vince Gilligan, set in Albuquerque, ranked: 1. Pluribus (the most important battle humanity has ever fought, but you might have trouble deciding which side you're on). 2. Better Call Saul (watch it before Breaking Bad, it's better, and it's a prequel anyway). 3. Breaking Bad.|,
         },
         {
             name    => "El Vado Motel",
@@ -2109,12 +2145,14 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Fort Courage",
             address => "Houck AZ",
-            blurb   => qq|The Pancake House that used to be here was destroyed in 2026. Last time I visited, the fort building inspired by the TV show F-Troop was still here, but who knows what you'll find by the time you read this. We've reached the all-is-lost moment in our story. We're two-thirds of the way through. It's the mirror of the midpoint, back when things still seemed so good. Things don't seem so good, now. We're about to break into Act III, the climax. Let's hope things get better.|,
+            blurb   =>
+qq|The Pancake House that used to be here was destroyed in 2026. Last time I visited, the fort building inspired by the TV show F-Troop was still here, but who knows what you'll find by the time you read this. We've reached the all-is-lost moment in our story. We're two-thirds of the way through. It's the mirror of the midpoint, back when things still seemed so good. Things don't seem so good, now. We're about to break into Act III, the climax. Let's hope things get better.|,
         },
         {
             name    => "Dotch Windsor's Painted Desert Trading Post",
             address => "Chambers AZ",
-            blurb   => qq|Take exit 320, head east a bit, then take the dirt road north half a mile. Stop at the gate that has a tiny sign that says Painted Desert Trading Post. There is a lock with a code on it. You can call the number on the sign to get the code, you will need to text them a photo of your id. Enter the code into the lock and hit the unlock button. Go through the gate and close it behind you. Immediately turn left, go west 2.6 miles. When you get to the Trading Post, you can go in, but make sure to keep all gates closed when you leave.
+            blurb   =>
+qq|Take exit 320, head east a bit, then take the dirt road north half a mile. Stop at the gate that has a tiny sign that says Painted Desert Trading Post. There is a lock with a code on it. You can call the number on the sign to get the code, you will need to text them a photo of your id. Enter the code into the lock and hit the unlock button. Go through the gate and close it behind you. Immediately turn left, go west 2.6 miles. When you get to the Trading Post, you can go in, but make sure to keep all gates closed when you leave.
 |,
             hide_qr => 1,
         },
@@ -2181,7 +2219,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Two Guns",
             address => "Two Guns AZ",
-            blurb   => qq|The first time I visited this place, it was for a group photo shoot. I ended up taking sexy photos of a woman who later went on to indirectly cause a noteworthy shooting death on a movie set. No one has ever seen these photos. If any tabloid is interested in making me rich, get in touch. If you think you saw these photos in my YouTube video, oh no, you didn't. You saw the ones that were safe for YouTube.|,
+            blurb   =>
+qq|The first time I visited this place, it was for a group photo shoot. I ended up taking sexy photos of a woman who later went on to indirectly cause a noteworthy shooting death on a movie set. No one has ever seen these photos. If any tabloid is interested in making me rich, get in touch. If you think you saw these photos in my YouTube video, oh no, you didn't. You saw the ones that were safe for YouTube.|,
         },
         {
             name    => "Twin Arrows Trading Post Ruins",
@@ -2189,8 +2228,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
             blurb   => qq|There's only one arrow here now. Someone should make a perfect replica and surreptitiously install it in the middle of the night. Or just put the original one back. The rumor is, it's still out there somewhere.|,
         },
         {
-            name    => "Americana Motor Hotel",
-            address => "2650 E Rte 66, Flagstaff AZ",
+            name    => "Museum Club",
+            address => "3404 E Rte 66, Flagstaff AZ",
             blurb   => qq||,
         },
         {
@@ -2427,7 +2466,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Road Runner's Retreat",
             address => "Chambless CA",
-            blurb   => qq|This one is out of order for a reason. If you've navigated the road closures and construction detours and made it to Guardian Lion East, you can probably find the Road Runner's Retreat sign. Head back the way you came, five miles east on 66. Do not make the left onto Kelbaker Rd. Instead, drive around the road closed signs. The road is in great condition all the way to the Retreat sign. Those road closed signs should really be moved back a couple miles. Beyond the Retreat sign, road conditions are anyone's guess. Recently restored, this sign even lights up sometimes in the evenings.|,
+            blurb   =>
+qq|This one is out of order for a reason. If you've navigated the road closures and construction detours and made it to Guardian Lion East, you can probably find the Road Runner's Retreat sign. Head back the way you came, five miles east on 66. Do not make the left onto Kelbaker Rd. Instead, drive around the road closed signs. The road is in great condition all the way to the Retreat sign. Those road closed signs should really be moved back a couple miles. Beyond the Retreat sign, road conditions are anyone's guess. Recently restored, this sign even lights up sometimes in the evenings.|,
             hide_qr => 1,
         },
         {
@@ -2453,7 +2493,8 @@ There is a small linoleum Toynbee Tile mosaic embedded into the asphalt near the
         {
             name    => "Bagdad Cafe",
             address => "46548 National Trails Hwy, Newberry Springs CA",
-            blurb   => qq|This place is beloved by weird German tourists because of the 1987 film Bagdad Cafe. That film is about weird German tourists finding their home-away-from-home at this place. Owner Andrea Pruett slept on a mattress on the floor here while rain dripped through the leaky roof. She did this to keep the place alive for you and me. She's no longer with us. Leave a tip in the jar.|,
+            blurb   =>
+qq|This place is beloved by weird German tourists because of the 1987 film Bagdad Cafe. That film is about weird German tourists finding their home-away-from-home at this place. Owner Andrea Pruett slept on a mattress on the floor here while rain dripped through the leaky roof. She did this to keep the place alive for you and me. She's no longer with us. Leave a tip in the jar.|,
         },
         {
             name    => "The Barn",
@@ -2665,7 +2706,8 @@ It took me years to figure out a way to summarize my entire philosophy in a way 
         {
             name    => "Tail O' the Pup",
             address => "8512 Santa Monica Blvd, West Hollywood CA",
-            blurb   => qq|I discovered this place when I was watching old episodes of The Rockford Files. They stopped here in the first episode. I had to know if it still existed. That led me to Alison Martino's social media community Vintage Los Angeles. She did a report on the place, as it was being restored and moved. I visited it here, in its new location, as soon as it opened. Pay attention, because there is a secret door nearby.|,
+            blurb   =>
+qq|I discovered this place when I was watching old episodes of The Rockford Files. They stopped here in the first episode. I had to know if it still existed. That led me to Alison Martino's social media community Vintage Los Angeles. She did a report on the place, as it was being restored and moved. I visited it here, in its new location, as soon as it opened. Pay attention, because there is a secret door nearby.|,
         },
         {
             name    => "Edelweiss Chocolates",
