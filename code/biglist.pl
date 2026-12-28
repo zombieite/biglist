@@ -21,8 +21,7 @@ sub main {
     my $website_dir         = '/Users/firebird/Desktop/local/web/biglist/website';
     my $qr_dir              = File::Spec->catfile( $oversize_output_dir, 'qr_codes' );
     my $out_docx            = File::Spec->catfile( $oversize_output_dir, 'wasteland_firebirds_big_list-base.docx' );
-    my $out_html_forward    = File::Spec->catfile( $website_dir,         'index.html' );
-    my $out_html_backward   = File::Spec->catfile( $website_dir,         'backward.html' );
+    my $out_html            = File::Spec->catfile( $website_dir,         'index.html' );
     my $qr_width            = '4.0in';
     my $qrs                 = [];
     my $links               = [];
@@ -30,7 +29,7 @@ sub main {
     ensure_dir($output_dir);
     ensure_dir($oversize_output_dir);
     generate_qr_codes_and_links( $addresses, $qr_dir, $qrs, $links, 0 );
-    make_docs( $addresses, $qrs, $links, $input_dir, $output_dir, $oversize_output_dir, $qr_dir, $qr_width, $out_docx, $out_html_forward, $out_html_backward, $line_break, $page_break );
+    make_docs( $addresses, $qrs, $links, $input_dir, $output_dir, $oversize_output_dir, $qr_dir, $qr_width, $out_docx, $out_html, $line_break, $page_break );
     print "Make sure all QR codes work as desired.\n";
     print "Open DOCX in Pages. Save as a Pages doc to work on it.\n";
     print "Highlight all text. Under Format, Body, Style, Font, choose Crimson Text 13.\n";
@@ -205,15 +204,13 @@ sub generate_qr_codes_and_links {
 }
 
 sub make_docs {
-    my ( $addresses, $qrs, $links, $input_dir, $output_dir, $oversize_output_dir, $qr_dir, $qr_width, $out_docx, $out_html_forward, $out_html_backward, $line_break, $page_break ) = @_;
+    my ( $addresses, $qrs, $links, $input_dir, $output_dir, $oversize_output_dir, $qr_dir, $qr_width, $out_docx, $out_html, $line_break, $page_break ) = @_;
 
     # Build a Pandoc md file and an html file for the website
     my $md_path = File::Spec->catfile( $output_dir, 'book.md' );
     open my $md, '>', $md_path or die "Can't write '$md_path': $!";
-    open my $html_forward, '>', $out_html_forward
-      or die "Can't write '$out_html_forward': $!";
-    open my $html_backward, '>', $out_html_backward
-      or die "Can't write '$out_html_backward': $!";
+    open my $html, '>', $out_html
+      or die "Can't write '$out_html': $!";
     my @html_rows;
 
     # Website header
@@ -285,6 +282,40 @@ a {
     color: inherit;
     text-decoration: underline;
 }
+#directions {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #fdfcf8;
+    border-block: 1px solid #ddd;
+    margin-bottom: 0.6rem;
+    font-size: clamp(0.85rem, 3.8vw, 1.1rem);
+}
+#directions:not([hidden]) {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 0.8em;
+}
+#directions button {
+    background: none;
+    border: 0;
+    padding: 0;
+    min-height: 44px;
+    color: #555;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+#directions [aria-pressed="true"] {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: default;
+}
+#top {
+    margin-left: auto;
+}
 ol {
     padding-left: 2.5rem;
     margin: 0;
@@ -322,6 +353,7 @@ li.CA { background: #e7f3e8; } /* coastal faded teal */
 img {
     display: block;
     width: 100%;
+    height: auto;
     margin-bottom: 0.85rem;
 }
 	</style>
@@ -329,7 +361,7 @@ img {
 <body>
 <h1>WASTELAND FIREBIRD'S BIG LIST OF THE $number_of_best_things BEST THINGS ON ROUTE 66</h1>
 <h2>A curious guide to Route 66 and the American Dream, updated $year $month_abbrev $mday</h2>
-<a href="$book_link"><img src="pictures/cover.jpg"></a>
+<a href="$book_link"><img src="pictures/cover.jpg" width="1200" height="1048"></a>
 <h1><a href="$book_link"><span class="c4">This</span> <span class="c1">Book</span> <span class="c2">is</span> <span class="c3">available</span> <span class="c4">now</span><span class="c1">!</span> <span class="c2">Click</span> <span class="c3">here</span> <span class="c4">to</span> <span class="c1">buy</span><span class="c2">!</span></a></h1>
 <h3>Wasteland Firebird's Big List of the Best Things On Route 66 is like no other Route 66 guide. Each page has a QR code that opens up Google Maps directions to your next destination. If you stop at every address, you'll be on Route 66. No app needed! It's all the best things, personally verified twice a year. Many pages contain descriptions, reviews, recommendations, memories, or musings about the American Dream.</h3>
 <h3>Wasteland Firebird travels the Route twice a year, obsessively adding and subtracting items from this list along the way. None of the businesses in this book paid to appear in it. This book is solely a list of places that are beautiful, old, quirky, luxurious, or delicious. Every place in this book is worth at least a brief stop. Some of the entries are new discoveries that have never before been seen in connection with Route 66, such as "Room Attack" and "Toynbee Tiles."</h3>
@@ -488,31 +520,104 @@ ${line_break}
 |;
     print $md $page_break;
 
-    my $html_footer = qq|
-<img src="pictures/beauty.jpg">
+    print $html $html_header;
+    print $html <<'ROUTE';
+<nav id="directions" aria-label="Route direction" hidden>
+    <button id="west" aria-pressed="true">Chicago → LA</button>
+    <button id="east" aria-pressed="false">LA → Chicago</button>
+    <button id="top" aria-label="Back to top">↑ Top</button>
+</nav>
+<ol>
+ROUTE
+    print $html @html_rows;
+    print $html <<'FOOTER';
+</ol>
+<img src="pictures/beauty.jpg" width="1600" height="894">
+<script>
+const directions = document.getElementById('directions');
+const west = document.getElementById('west');
+const east = document.getElementById('east');
+const list = document.querySelector('ol');
+const storageKey = 'route66-position';
+let saved;
+try {
+    saved = JSON.parse(localStorage.getItem(storageKey));
+} catch {
+    // The list and direction controls also work with storage disabled.
+}
+
+directions.hidden = false;
+let eastbound = false;
+function setDirection(reverse) {
+    if (eastbound === reverse) return;
+    eastbound = reverse;
+    list.replaceChildren(...Array.from(list.children).reverse());
+    west.setAttribute('aria-pressed', String(!reverse));
+    east.setAttribute('aria-pressed', String(reverse));
+}
+
+// The Maps link identifies a destination even when the list is renumbered.
+function currentStop() {
+    const bar = directions.getBoundingClientRect();
+    if (bar.top > 0) return null;
+    for (const stop of list.children) {
+        if (stop.getBoundingClientRect().bottom > bar.bottom) return stop;
+    }
+    return list.lastElementChild;
+}
+
+function showStop(stop) {
+    const top = window.scrollY + stop.getBoundingClientRect().top;
+    window.scrollTo(0, top - directions.offsetHeight);
+}
+
+function remember() {
+    const stop = currentStop();
+    const destination = stop?.querySelector('a')?.href;
+    try {
+        localStorage.setItem(storageKey, JSON.stringify({ eastbound, destination }));
+    } catch {
+        // Storage may be unavailable or full.
+    }
+}
+
+function changeDirection(reverse) {
+    if (reverse === eastbound) return;
+    const stop = currentStop();
+    setDirection(reverse);
+    if (stop) showStop(stop);
+    remember();
+}
+
+west.onclick = () => changeDirection(false);
+east.onclick = () => changeDirection(true);
+document.getElementById('top').onclick = () => {
+    window.scrollTo(0, 0);
+    remember();
+};
+
+setDirection(saved?.eastbound === true);
+if (saved?.destination && !location.hash) {
+    const link = Array.from(list.querySelectorAll('a')).find(a => a.href === saved.destination);
+    if (link) showStop(link.closest('li'));
+}
+
+let saveTimer;
+window.addEventListener('scroll', () => {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(remember, 150);
+});
+document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+        clearTimeout(saveTimer);
+        remember();
+    }
+});
+</script>
 </body>
 </html>
-|;
-
-    print $html_forward $html_header;
-    print $html_forward qq|<hr><h3><span style="color:#000;">Chicago to LA</span> &middot; <a href="backward.html">LA to Chicago</a></h3>|;
-    print $html_forward "<ol>\n";
-    for my $html_row (@html_rows) {
-        print $html_forward $html_row;
-    }
-    print $html_forward "</ol>\n";
-    print $html_forward $html_footer;
-    close $html_forward or die "Error closing $out_html_forward: $!";
-
-    print $html_backward $html_header;
-    print $html_backward qq|<hr><h3><a href="/">Chicago to LA</a> &middot; <span style="color:#000;">LA to Chicago</span></h3>|;
-    print $html_backward "<ol>\n";
-    for my $html_row ( reverse @html_rows ) {
-        print $html_backward $html_row;
-    }
-    print $html_backward "</ol>\n";
-    print $html_backward $html_footer;
-    close $html_backward or die "Error closing $out_html_backward: $!";
+FOOTER
+    close $html or die "Error closing $out_html: $!";
 
     close $md or die "Error closing $md_path: $!";
 

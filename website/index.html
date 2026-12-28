@@ -56,6 +56,40 @@ a {
     color: inherit;
     text-decoration: underline;
 }
+#directions {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: #fdfcf8;
+    border-block: 1px solid #ddd;
+    margin-bottom: 0.6rem;
+    font-size: clamp(0.85rem, 3.8vw, 1.1rem);
+}
+#directions:not([hidden]) {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0 0.8em;
+}
+#directions button {
+    background: none;
+    border: 0;
+    padding: 0;
+    min-height: 44px;
+    color: #555;
+    font: inherit;
+    text-decoration: underline;
+    cursor: pointer;
+}
+#directions [aria-pressed="true"] {
+    color: #000;
+    font-weight: 600;
+    text-decoration: none;
+    cursor: default;
+}
+#top {
+    margin-left: auto;
+}
 ol {
     padding-left: 2.5rem;
     margin: 0;
@@ -93,6 +127,7 @@ li.CA { background: #e7f3e8; } /* coastal faded teal */
 img {
     display: block;
     width: 100%;
+    height: auto;
     margin-bottom: 0.85rem;
 }
 	</style>
@@ -100,7 +135,7 @@ img {
 <body>
 <h1>WASTELAND FIREBIRD'S BIG LIST OF THE 427 BEST THINGS ON ROUTE 66</h1>
 <h2>A curious guide to Route 66 and the American Dream, updated 2026 Dec 28</h2>
-<a href="https://www.lulu.com/shop/john-binns/wasteland-firebirds-big-list-of-the-416-best-things-on-route-66/paperback/product-zmep9ym.html?page=1&pageSize=4"><img src="pictures/cover.jpg"></a>
+<a href="https://www.lulu.com/shop/john-binns/wasteland-firebirds-big-list-of-the-416-best-things-on-route-66/paperback/product-zmep9ym.html?page=1&pageSize=4"><img src="pictures/cover.jpg" width="1200" height="1048"></a>
 <h1><a href="https://www.lulu.com/shop/john-binns/wasteland-firebirds-big-list-of-the-416-best-things-on-route-66/paperback/product-zmep9ym.html?page=1&pageSize=4"><span class="c4">This</span> <span class="c1">Book</span> <span class="c2">is</span> <span class="c3">available</span> <span class="c4">now</span><span class="c1">!</span> <span class="c2">Click</span> <span class="c3">here</span> <span class="c4">to</span> <span class="c1">buy</span><span class="c2">!</span></a></h1>
 <h3>Wasteland Firebird's Big List of the Best Things On Route 66 is like no other Route 66 guide. Each page has a QR code that opens up Google Maps directions to your next destination. If you stop at every address, you'll be on Route 66. No app needed! It's all the best things, personally verified twice a year. Many pages contain descriptions, reviews, recommendations, memories, or musings about the American Dream.</h3>
 <h3>Wasteland Firebird travels the Route twice a year, obsessively adding and subtracting items from this list along the way. None of the businesses in this book paid to appear in it. This book is solely a list of places that are beautiful, old, quirky, luxurious, or delicious. Every place in this book is worth at least a brief stop. Some of the entries are new discoveries that have never before been seen in connection with Route 66, such as "Room Attack" and "Toynbee Tiles."</h3>
@@ -116,7 +151,12 @@ img {
 <a class="c1" href="https://www.google.com/maps/d/u/0/edit?mid=1AhAphxJ0eg_DRkiHp21btHCNyuxCCT4&ll=32.175316365813835%2C-106.71410537451172&z=5">Wasteland Firebird's Big Map of the Best Things On Route 66</a>
 </h2>
 <br>
-<hr><h3><span style="color:#000;">Chicago to LA</span> &middot; <a href="backward.html">LA to Chicago</a></h3><ol>
+<nav id="directions" aria-label="Route direction" hidden>
+    <button id="west" aria-pressed="true">Chicago → LA</button>
+    <button id="east" aria-pressed="false">LA → Chicago</button>
+    <button id="top" aria-label="Back to top">↑ Top</button>
+</nav>
+<ol>
 
 <li class="IL"><div class="place"><div class="place-name">
 Navy Pier
@@ -2680,7 +2720,87 @@ Santa Monica Pier
 <a href="https://www.google.com/maps/search/?api=1&query=Santa%20Monica%20Pier%2C%20Santa%20Monica%20CA" target="_blank" rel="noopener noreferrer">Santa Monica CA</a>
 </div></div></li>
 </ol>
+<img src="pictures/beauty.jpg" width="1600" height="894">
+<script>
+const directions = document.getElementById('directions');
+const west = document.getElementById('west');
+const east = document.getElementById('east');
+const list = document.querySelector('ol');
+const storageKey = 'route66-position';
+let saved;
+try {
+    saved = JSON.parse(localStorage.getItem(storageKey));
+} catch {
+    // The list and direction controls also work with storage disabled.
+}
 
-<img src="pictures/beauty.jpg">
+directions.hidden = false;
+let eastbound = false;
+function setDirection(reverse) {
+    if (eastbound === reverse) return;
+    eastbound = reverse;
+    list.replaceChildren(...Array.from(list.children).reverse());
+    west.setAttribute('aria-pressed', String(!reverse));
+    east.setAttribute('aria-pressed', String(reverse));
+}
+
+// The Maps link identifies a destination even when the list is renumbered.
+function currentStop() {
+    const bar = directions.getBoundingClientRect();
+    if (bar.top > 0) return null;
+    for (const stop of list.children) {
+        if (stop.getBoundingClientRect().bottom > bar.bottom) return stop;
+    }
+    return list.lastElementChild;
+}
+
+function showStop(stop) {
+    const top = window.scrollY + stop.getBoundingClientRect().top;
+    window.scrollTo(0, top - directions.offsetHeight);
+}
+
+function remember() {
+    const stop = currentStop();
+    const destination = stop?.querySelector('a')?.href;
+    try {
+        localStorage.setItem(storageKey, JSON.stringify({ eastbound, destination }));
+    } catch {
+        // Storage may be unavailable or full.
+    }
+}
+
+function changeDirection(reverse) {
+    if (reverse === eastbound) return;
+    const stop = currentStop();
+    setDirection(reverse);
+    if (stop) showStop(stop);
+    remember();
+}
+
+west.onclick = () => changeDirection(false);
+east.onclick = () => changeDirection(true);
+document.getElementById('top').onclick = () => {
+    window.scrollTo(0, 0);
+    remember();
+};
+
+setDirection(saved?.eastbound === true);
+if (saved?.destination && !location.hash) {
+    const link = Array.from(list.querySelectorAll('a')).find(a => a.href === saved.destination);
+    if (link) showStop(link.closest('li'));
+}
+
+let saveTimer;
+window.addEventListener('scroll', () => {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(remember, 150);
+});
+document.addEventListener('visibilitychange', () => {
+    if (document.hidden) {
+        clearTimeout(saveTimer);
+        remember();
+    }
+});
+</script>
 </body>
 </html>
