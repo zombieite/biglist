@@ -234,6 +234,12 @@ sub make_docs {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>THE EASIEST AND BEST GUIDE TO ROUTE 66</title>
+    <meta name="theme-color" content="#fdfcf8">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Route 66">
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
     <link rel="icon" href="/favicon.png">
 	<style>
 html {
@@ -241,24 +247,33 @@ html {
 }
 body {
     margin: 0;
-    padding: 2rem;
+    padding: clamp(0.85rem, 4vw, 2rem);
+    overflow-wrap: anywhere;
     background: #fdfcf8;
     color: #222;
     font-family: Futura, "Avenir Next", Avenir, sans-serif;
     line-height: 1.5;
 }
 h1 {
-    font-size: 2.4rem;
+    font-size: clamp(1.35rem, 0.95rem + 2.4vw, 2.4rem);
+    line-height: 1.16;
+    text-wrap: balance;
     font-weight: 600;
     letter-spacing: 0.01em;
-	text-transform: uppercase;
-    margin: 0;
+    text-transform: uppercase;
+    margin: 0 0 0.3em;
 }
 h2 {
-    font-size: 1.5rem;
+    font-size: clamp(1.05rem, 0.8rem + 1.2vw, 1.5rem);
+    line-height: 1.35;
+    margin: 0 0 0.65em;
     font-weight: 400;
     letter-spacing: -0.01em;
     color: #666;
+}
+.marketing {
+    font-size: clamp(1rem, 0.8rem + 0.9vw, 1.5rem);
+    line-height: 1.6;
     margin: 0;
 }
 h3 {
@@ -305,7 +320,9 @@ li.CA { background: #e7f3e8; } /* coastal faded teal */
 .c3 { color: #0000aa; }
 .c4 { color: #000000; }
 img {
-	width: 100%;
+    display: block;
+    width: 100%;
+    margin-bottom: 0.85rem;
 }
 	</style>
 </head>
@@ -316,7 +333,7 @@ img {
 <h1><a href="$book_link"><span class="c4">This</span> <span class="c1">Book</span> <span class="c2">is</span> <span class="c3">available</span> <span class="c4">now</span><span class="c1">!</span> <span class="c2">Click</span> <span class="c3">here</span> <span class="c4">to</span> <span class="c1">buy</span><span class="c2">!</span></a></h1>
 <h3>Wasteland Firebird's Big List of the Best Things On Route 66 is like no other Route 66 guide. Each page has a QR code that opens up Google Maps directions to your next destination. If you stop at every address, you'll be on Route 66. No app needed! It's all the best things, personally verified twice a year. Many pages contain descriptions, reviews, recommendations, memories, or musings about the American Dream.</h3>
 <h3>Wasteland Firebird travels the Route twice a year, obsessively adding and subtracting items from this list along the way. None of the businesses in this book paid to appear in it. This book is solely a list of places that are beautiful, old, quirky, luxurious, or delicious. Every place in this book is worth at least a brief stop. Some of the entries are new discoveries that have never before been seen in connection with Route 66, such as "Room Attack" and "Toynbee Tiles."</h3>
-<h2>
+<h2 class="marketing">
 <a class="c1" href="https://www.youtube.com/playlist?list=PLA_KEM2YJkctJhl8hcghFpyMN1igPFB0p">YouTube</a> &middot; 
 <a class="c2" href="https://www.reddit.com/user/WastelandFirebird/">Reddit</a> &middot; 
 <a class="c3" href="https://wastelandfirebird.substack.com/">Substack</a> &middot; 
