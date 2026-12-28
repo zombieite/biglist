@@ -15,10 +15,10 @@ sub main {
     my $line_break          = "  \n";
     my $page_break          = "```{=openxml}\n<w:p><w:r><w:br w:type=\"page\"/></w:r></w:p>\n```\n\n";
     my $addresses           = get_locations();
-    my $input_dir           = '/Users/firebird/Desktop/local/txt/original/nonfiction/route_66/biglist/data';
-    my $output_dir          = '/Users/firebird/Desktop/local/txt/original/nonfiction/route_66/biglist/generated';
-    my $oversize_output_dir = '/Users/firebird/Desktop/local/txt/original/nonfiction/route_66/biglist/generated/oversize';
-    my $website_dir         = '/Users/firebird/Desktop/local/txt/original/nonfiction/route_66/biglist/website';
+    my $input_dir           = '/Users/firebird/Desktop/local/web/biglist/data';
+    my $output_dir          = '/Users/firebird/Desktop/local/web/biglist/generated';
+    my $oversize_output_dir = '/Users/firebird/Desktop/local/web/biglist/generated/oversize';
+    my $website_dir         = '/Users/firebird/Desktop/local/web/biglist/website';
     my $qr_dir              = File::Spec->catfile( $oversize_output_dir, 'qr_codes' );
     my $out_docx            = File::Spec->catfile( $oversize_output_dir, 'wasteland_firebirds_big_list-base.docx' );
     my $out_html_forward    = File::Spec->catfile( $website_dir,         'index.html' );
