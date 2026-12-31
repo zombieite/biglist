@@ -769,6 +769,11 @@ qq|My favorite scene in The Blues Brothers is when they park their car at the en
             blurb   => qq||,
         },
         {
+            name    => "Riviera Restaurant",
+            address => "206 N Center St, Gardner IL",
+            blurb   => qq|It's not open for business anymore, but it's a beautiful old place. On the way there, look for the little free library and the two-cell jail.|,
+        },
+        {
             name    => "Gothic Church Dwight Townhall",
             address => "201 N Franklin St, Dwight IL",
             blurb   => qq||,
