@@ -801,6 +801,12 @@ qq|In the 80s, we were pretty sure that modern cars would not be loved and prese
 qq|Bob Waldmire was a Route 66 artist. His name is one of the names you should learn and remember during this trip. His orange Volkswagen bus is here. His "Land Yacht" school bus is also here, sometimes. In 2024, by sheer chance, I ended up here right on one of the rare days that the bus was here and the interior was open to the public. I put some video of the Land Yacht up on YouTube. Search for "Wasteland Firebird Route 66."|,
         },
         {
+            name    => "Emma's Legacy Quilts",
+            address => "213 N Mill St, Pontiac IL",
+            blurb   =>
+qq|I spent the first half of my life in the USA. During that time, like most humans, I accumulated hundreds of random possessions. When I moved to Australia on a budget, I took none of those possessions with me. It was only after I arrived that I figured out which possessions were going to be hard to replace. One of them was a quilt. They're hard to come by on the other side of the planet. All I could find were polyester-filled "duvets" with "duvet covers." I prefer a 100% cotton quilt with 100% cotton batting. It turns out that quilts have been made all over the world, but they are an especially American thing. American quilting transcends cultural divides. I'm just gonna start listing American quilting subcultures until I run out of room. African American, Amish, Appalachian, Gay/Lesbian, Hawaiian, Hmong, Mennonite, Methodist, Midwestern, Military, Modernist, Mormon, Native American, New England, Pennsylvania Dutch, Southwestern....|,
+        },
+        {
             name    => "Pontiac Oakland Auto Museum",
             address => "205 N Mill St, Pontiac IL",
             blurb   =>
