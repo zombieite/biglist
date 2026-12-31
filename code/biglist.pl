@@ -749,6 +749,11 @@ qq|Room 221 has a "Room Attack" painting of the Blues Brothers behind the abstra
 qq|My favorite scene in The Blues Brothers is when they park their car at the end of a narrow alley, in a tiny electrical closet just a few inches wider than the car itself. This was originally supposed to be an explanation of how the car got its supernatural powers. I always saw it as a humorous but accurate depiction of the hassles of city parking. If you have no idea what scene I'm talking about, that could be because it was cut from some versions of the film.|,
         },
         {
+            name    => "Route 66 Creamery Wilmington",
+            address => "507 E Baltimore St, Wilmington IL",
+            blurb   => qq||,
+        },
+        {
             name    => "Gemini Giant",
             address => "201 Bridge St, Wilmington IL",
             blurb   => qq|Another Muffler Man. Get out and get a close look at his metal-flake suit.|,
@@ -1006,7 +1011,7 @@ qq|When I first saw this place, I stood outside and enjoyed the fact that it exi
             blurb   => qq|There's a wild collection of Muffler People and other Muffler Species here. Maybe even some Muffler Aliens.|,
         },
         {
-            name    => "Route 66 Creamery",
+            name    => "Route 66 Creamery Hamel",
             address => "11 S Old Rte 66, Hamel IL",
             blurb   => qq|The employees here are the most pure, kind, well-adjusted, hard-working young people I've ever met. Hamel Illinois is America at its best.|,
         },
